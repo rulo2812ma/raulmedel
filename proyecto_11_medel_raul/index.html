@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🍅 La Tavola  medel amnalco raul 5E</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="imgs/logotipo.png" type="image/x-icon">
+    <script src="https://kit.fontawesome.com/2193d055c9.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <a href="#inicio" aria-label="Inicio Comida Italiana">
+                    
+                    <h1>La Tavola</h1>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#menu">Menú</a></li>
+                <li><a href="#reservas">Reservas</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h2>Bienvenido a La Tavola</h2>
+            <p>Auténtica tradición italiana para compartir</p>
+            <a href="#menu" class="btn">Ver Menú</a>
+        </div>
+    </section>
+
+    <section id="menu" class="menu-section">
+        <h2>Nuestro menú</h2>
+        <div class="menu-grid">
+            <!-- 1. Pizzas (Antes estaba en el lugar 5) -->
+            <div class="menu-item">
+                <a href="pagEx/pizzas.html">
+                    <img src="imgs/pizza1.jpg" alt="Pizzas artesanales">
+                    <h3>Pizze Artigianali — Desde $195 MXN</h3>
+                    <p>Masa madre horneada a la leña con salsa de tomate San Marzano, mozzarella fior di latte, albahaca fresca y aceite de oliva extra virgen.</p>
+                </a>
+            </div>
+
+            <!-- 2. Panninos (Antes estaba en el lugar 3) -->
+            <div class="menu-item">
+                <a href="pagEx/panninos.html">
+                    <img src="imgs/panini1.jpg" alt="Panini y Focaccias">
+                    <h3>Panini & Focacce — Desde $145 MXN</h3>
+                    <p>Pan ciabatta crujiente relleno de prosciutto di Parma, queso provolone ahumado, rúcula silvestre, tomates deshidratados y pesto genovés.</p>
+                </a>
+            </div>
+
+            <!-- 3. Pastas (Antes estaba en el lugar 2) -->
+            <div class="menu-item">
+                <a href="pagEx/pastas.html">
+                    <img src="imgs/penne.png" alt="Pastas frescas">
+                    <h3>Paste Fresche — Desde $180 MXN</h3>
+                    <p>Pasta artesanal de sémola de trigo duro servida con ragú boloñés de cocción lenta, guanciale crujiente, pecorino romano y trufa negra.</p>
+                </a>
+            </div>
+
+            <!-- 4. Carnes (Antes estaba en el lugar 1) -->
+            <div class="menu-item">
+                <a href="pagEx/carnes.html">
+                    <img src="imgs/carne1.jpg" alt="Cortes y carnes">
+                    <h3>Secondi di Carne — Desde $290 MXN</h3>
+                    <p>Cortes prime a la parrilla y ossobuco braseado con reducción de vino Chianti, romero fresco, ajo rostizado y mantequilla de salvia.</p>
+                </a>
+            </div>
+
+            <!-- 5. Coctelería y Postres (Antes estaba en el lugar 4) -->
+            <div class="menu-item">
+                <a href="pagEx/cocteleria-postres.html">
+                    <img src="imgs/bellini_sin_alcohol.png" alt="Bebidas y postres">
+                    <h3>Dolci & Aperitivi — Desde $110 MXN</h3>
+                    <p>Tiramisú clásico con queso mascarpone y café espresso, panna cotta de frutos rojos y refrescantes spritz de naranja sanguina y prosecco.</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="reservas" class="reservas-section">
+        <h2>Reserva tu mesa</h2>
+        <form action="https://formspree.io/f/xkjbwzyo" method="POST" class="reserva-form">
+            <input type="text" placeholder="Nombre completo" name="nombre" required>
+
+            <input type="email" placeholder="Email" name="email" required>
+
+            <input type="tel" placeholder="Teléfono" name="telefono" required>
+
+            <input type="date" name="fecha" required>
+
+            <input type="time" name="hora" required>
+
+            <select name="personas" required>
+                <option value="">Número de personas</option>
+                <option value="1">1 persona</option>
+                <option value="2">2 personas</option>
+                <option value="3">3 personas</option>
+                <option value="4">4 personas</option>
+            </select>
+
+            <button type="submit" class="btn">Reservar</button>
+        </form>
+    </section>
+
+    <section id="contacto" class="contacto-section">
+        <h2>Contacto</h2>
+        <div class="contacto-info">
+            <div>
+                <a href="https://www.google.com/maps/dir/?api=1&destination=Zocalo+de+Puebla+Puebla+Mexico" target="_blank" 
+                rel="noopener noreferrer"
+                title="Trazar ruta en Google Maps - La Tavola">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <p>La Tavola Puebla</p>
+                </a>
+            </div>
+            <div>
+                <a href="tel:+522441065542" title="Abrir marcado de teléfono">
+                    <i class="fas fa-phone"></i>
+                    <p>244 106 5542</p>
+                </a>
+            </div>
+            <div>
+                <a href="mailto:rulo2812ma@gmail.com" title="Abrir app de correo electrónico">
+                    <i class="fas fa-envelope"></i>
+                    <p>rulo2812ma@gmail.com</p>
+                </a>
+            </div>
+        </div>
+
+        <div class="redes-contacto">
+            <a href="https://www.facebook.com/p/La-Travola-100081083416739/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                <i class="fab fa-facebook"></i>
+            </a>
+            <a href="https://www.instagram.com/la.tavola.oficial/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://www.tiktok.com/tag/restaurantes" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+                <i class="fab fa-tiktok"></i>
+            </a>
+        </div>
+    </section>
+    <footer>
+        <p><i class="fa fa-copyright" aria-hidden="true">Comida La Tavola: Todos los derechos reservados</i> <br>Con fines educativos.</p>
+    </footer>
+</body>
+</html>
